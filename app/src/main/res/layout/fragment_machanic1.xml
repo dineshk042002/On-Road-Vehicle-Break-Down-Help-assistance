@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Machanic1"
+    android:background="#B78692F7">
+
+
+    <TextView
+        android:id="@+id/textView4"
+        android:layout_width="wrap_content"
+        android:layout_height="112dp"
+        android:layout_marginTop="40dp"
+        android:gravity="center"
+        android:text="Machanic Details"
+        android:textSize="50dp"
+        android:textColor="#C6EF0707"
+        android:textStyle="bold"
+
+        android:layout_marginLeft="10dp"/>
+
+    <TextView
+        android:id="@+id/textView7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Enter the machanic details............."
+        android:textStyle="italic"
+        android:textColor="@color/black"
+        android:textSize="20dp"
+        android:layout_marginTop="150dp"/>
+
+</FrameLayout>

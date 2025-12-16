@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="8dp">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"></LinearLayout>
+
+    <ImageView
+        android:id="@+id/modelImage"
+        android:layout_width="152dp"
+        android:layout_height="226dp"
+        android:layout_marginTop="20dp"
+        android:contentDescription="Vehicle Image"
+        android:src="@drawable/car3" />
+
+    <ImageView
+        android:id="@+id/modelImage1"
+        android:layout_width="152dp"
+        android:layout_height="233dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="304dp"
+        android:contentDescription="Vehicle Image"
+        android:src="@drawable/car3" />
+
+    <ImageView
+        android:id="@+id/modelImage2"
+        android:layout_width="168dp"
+        android:layout_height="222dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="50dp"
+        android:contentDescription="Vehicle Image"
+        android:src="@drawable/car3" />
+
+    <ImageView
+        android:id="@+id/modelImage3"
+        android:layout_width="169dp"
+        android:layout_height="225dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="20dp"
+        android:layout_marginTop="240dp"
+        android:layout_marginEnd="43dp"
+        android:layout_marginBottom="306dp"
+        android:contentDescription="Vehicle Image"
+        android:src="@drawable/car3" />
+
+    <ImageView
+        android:id="@+id/modelImage4"
+        android:layout_width="160dp"
+        android:layout_height="231dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="243dp"
+        android:layout_marginBottom="41dp"
+        android:contentDescription="Vehicle Image"
+        android:src="@drawable/car3" />
+
+    <ImageView
+        android:id="@+id/modelImage5"
+        android:layout_width="156dp"
+        android:layout_height="224dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="45dp"
+        android:layout_marginBottom="46dp"
+        android:contentDescription="Vehicle Image"
+        android:src="@drawable/car3" />
+
+</RelativeLayout>

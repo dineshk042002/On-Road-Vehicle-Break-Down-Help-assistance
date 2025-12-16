@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MechonicFragment"
+    android:background="@drawable/car3">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="20dp"
+        android:text="Welcome to the machanic"
+        android:textAlignment="center"
+        android:textColor="#2E37DF"
+        android:textSize="50dp"
+        android:textStyle="bold" />
+
+    <android.widget.Button
+        android:id="@+id/twowheeler"
+        android:layout_width="match_parent"
+        android:layout_height="109dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="439dp"
+        android:background="@drawable/gradient_button"
+        android:text="Two Wheeler" />
+
+    <android.widget.Button
+        android:id="@+id/threewheeler"
+        android:layout_width="match_parent"
+        android:layout_height="109dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="302dp"
+        android:background="@drawable/gradient_button"
+        android:text="Three wheeler" />
+
+    <android.widget.Button
+        android:id="@+id/FourWheeler"
+        android:layout_width="match_parent"
+        android:layout_height="109dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="165dp"
+        android:background="@drawable/gradient_button"
+        android:text="four wheeler" />
+
+    <android.widget.Button
+        android:id="@+id/Other"
+        android:layout_width="match_parent"
+        android:layout_height="109dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="24dp"
+        android:text="other"
+        android:background="@drawable/gradient_button"/>
+
+
+</RelativeLayout>

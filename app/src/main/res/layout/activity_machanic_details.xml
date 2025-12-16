@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Machanic_Details">
+
+    <Button
+        android:id="@+id/submitbtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="238dp"
+        android:layout_marginBottom="108dp"
+        android:text="Submit" />
+
+    <Button
+        android:id="@+id/dinesh11"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="80dp"
+        android:layout_marginBottom="110dp"
+        android:text="Button" />
+
+    <EditText
+        android:id="@+id/edtname"
+        android:layout_width="299dp"
+        android:layout_height="66dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="48dp"
+        android:layout_marginBottom="609dp"
+        android:ems="10"
+        android:inputType="textPersonName"
+        android:hint="Enter your Name" />
+
+    <EditText
+        android:id="@+id/edtemail"
+        android:layout_width="289dp"
+        android:layout_height="66dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="54dp"
+        android:layout_marginBottom="486dp"
+        android:ems="10"
+        android:inputType="textPersonName"
+        android:hint="Enter your Email Id" />
+
+    <EditText
+        android:id="@+id/edtphone"
+        android:layout_width="291dp"
+        android:layout_height="72dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="48dp"
+        android:layout_marginBottom="345dp"
+        android:ems="10"
+        android:inputType="textPersonName"
+        android:hint="Enter your phone Number" />
+</RelativeLayout>

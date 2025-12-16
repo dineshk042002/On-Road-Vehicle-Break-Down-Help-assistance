@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MechonicFragment"
+    android:background="@drawable/car_image1">
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="709dp"
+        android:gravity="center"
+        android:text="Mechanic Information"
+
+        android:textColor="@color/white"
+        android:textSize="50dp"
+        android:textStyle="bold" />
+
+    <android.widget.Button
+        android:id="@+id/twowheeler1"
+        android:layout_width="match_parent"
+        android:layout_height="109dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="522dp"
+        android:background="@drawable/gradient_button"
+        android:text="Two Wheeler" />
+
+    <android.widget.Button
+        android:id="@+id/threeWheeler1"
+        android:layout_width="match_parent"
+        android:layout_height="109dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="355dp"
+        android:background="@drawable/gradient_button"
+        android:text="Three wheeler" />
+
+    <android.widget.Button
+        android:id="@+id/FourWheeler1"
+        android:layout_width="match_parent"
+        android:layout_height="109dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="184dp"
+        android:background="@drawable/gradient_button"
+        android:text="four wheeler" />
+
+    <android.widget.Button
+        android:id="@+id/Other"
+        android:layout_width="match_parent"
+        android:layout_height="109dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="24dp"
+        android:text="other"
+        android:background="@drawable/gradient_button"/>
+
+
+</RelativeLayout>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".admin"
+    android:background="@drawable/car_image1">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="32dp"
+        android:layout_marginBottom="891dp"
+        android:gravity="center"
+        android:text="Mechanic Information"
+        android:textColor="@color/white"
+        android:textSize="50sp"
+    android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/twowheeler2"
+        android:layout_width="205dp"
+        android:layout_height="182dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="278dp"
+        android:layout_marginBottom="446dp"
+        android:background="@drawable/gradient_button"
+        android:text="Two Wheeler" />
+
+    <Button
+        android:id="@+id/threeWheeler2"
+        android:layout_width="wrap_content"
+        android:layout_height="171dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="36dp"
+        android:layout_marginBottom="457dp"
+        android:background="@drawable/gradient_button"
+        android:text="Three Wheeler" />
+
+    <Button
+        android:id="@+id/FourWheeler2"
+        android:layout_width="194dp"
+        android:layout_height="178dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="282dp"
+        android:layout_marginBottom="179dp"
+        android:background="@drawable/gradient_button"
+        android:text="Four Wheeler" />
+
+    <Button
+        android:id="@+id/Other2"
+        android:layout_width="169dp"
+        android:layout_height="189dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="36dp"
+        android:layout_marginBottom="172dp"
+        android:background="@drawable/gradient_button"
+        android:text="Other" />
+</RelativeLayout>

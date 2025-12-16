@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/vechicle2"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="match_parent"
+        android:layout_height="910dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="223dp"
+        android:fontFamily="@font/bungee_inline"
+        android:text="WELCOME TO ONROAD VEHICLE BREAKDOWN HELP ASSISTANCE"
+        android:textAlignment="center"
+        android:textColor="#EFD702"
+        android:textSize="50dp"
+        android:textStyle="" />
+
+    <android.widget.Button
+        android:id="@+id/button"
+        android:layout_width="174dp"
+        android:layout_height="63dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="36dp"
+        android:layout_marginBottom="33dp"
+        android:textColor="#DFD395"
+        android:shadowColor="#FA5757"
+        android:text="Continue"
+        android:background="@drawable/gradient_button"
+        android:textAlignment="gravity" />
+</RelativeLayout>
